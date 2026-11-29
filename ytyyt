@@ -1,0 +1,49 @@
+#include<stdio.h>
+#define N 50
+int main()
+{
+    int a[N],i,search,found;
+    printf("Enter How many  Element you want to write (Max 50)\n");
+    scanf("%d",&a[N]);
+    if(a[N]<1||a[N]>50)
+    {
+        printf("Invalid Selection\n");
+        return 1;
+    }
+else
+    {
+        printf("Enter Your Array\n");
+        for(i=0;i<a[N];i++)
+            {
+                scanf("%d",&a[i]);
+            }
+    } 
+printf("Enter An Element To Search\n");
+    scanf("%d",&search);
+    for (i=0;i<a[N];i++)
+        {
+            if(search==a[i])
+            {
+                found=1;
+                break;
+            }
+        }
+
+if(found==1)
+{
+    printf("%d is Found At position %d at index%d",search,i+1,i);
+}
+else
+{
+    printf("Element not Found");
+}
+
+
+
+
+
+
+
+
+    return 0;
+}
